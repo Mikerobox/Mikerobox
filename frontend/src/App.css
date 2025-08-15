@@ -13,6 +13,43 @@ body {
     line-height: 1.6;
 }
 
+/* Custom red accent color */
+.accent-red {
+    color: #d52c12;
+}
+
+.bg-accent-red {
+    background-color: #d52c12;
+}
+
+.border-accent-red {
+    border-color: #d52c12;
+}
+
+.hover-accent-red:hover {
+    background-color: #d52c12;
+}
+
+.hover-border-accent-red:hover {
+    border-color: #d52c12;
+}
+
+.text-accent-red {
+    color: #d52c12;
+}
+
+.bg-accent-red-dark {
+    background-color: #b8240f;
+}
+
+.text-accent-red-light {
+    color: #f87171;
+}
+
+.bg-accent-red-light {
+    background-color: #fef2f2;
+}
+
 /* Smooth transitions for interactive elements */
 button {
     transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
@@ -34,18 +71,9 @@ button:active {
 /* Custom focus styles */
 button:focus,
 a:focus {
-    outline: 2px solid #10b981;
+    outline: 2px solid #d52c12;
     outline-offset: 2px;
     border-radius: 4px;
-}
-
-/* Ensure proper contrast for text */
-.text-green-700 {
-    color: #047857;
-}
-
-.text-green-800 {
-    color: #065f46;
 }
 
 /* Smooth scrolling for any anchor links */
